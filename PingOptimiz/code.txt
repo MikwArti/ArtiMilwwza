@@ -1,0 +1,67 @@
+#include <iostream>
+#include <windows.h>
+#include <string>
+
+int main() {
+    SetConsoleOutputCP(CP_UTF8);
+    SetConsoleTitleA("PingOptimizer v2.4");
+    system("cls");
+
+    std::cout << "\033[36m=== PingOptimizer v2.4 ===\033[0m\n\n";
+    Sleep(800);
+
+    std::cout << "[*] Анализ сетевого адаптера...\n";
+    Sleep(1200);
+
+    std::cout << "[*] Сброс кэша DNS и оптимизация TCP/IP...\n";
+    Sleep(1500);
+
+    std::cout << "[*] Применение низкоуровневых настроек маршрутизации...\n";
+    Sleep(1500);
+
+    std::cout << "[*] Синхронизация игровых портов и загрузка модулей...\n";
+    Sleep(1800);
+
+    system("cls");
+
+    std::string skull = R"(
+                 uuuuuuu
+             uu$$$$$$$$$$$uu
+          uu$$$$$$$$$$$$$$$$$uu
+         u$$$$$$$$$$$$$$$$$$$$$u
+        u$$$$$$$$$$$$$$$$$$$$$$$u
+       u$$$$$$$$$$$$$$$$$$$$$$$$$u
+       u$$$$$$$$$$$$$$$$$$$$$$$$$u
+       u$$$$$$"   "$$$"   "$$$$$$u
+       "$$$$"      u$u       $$$$"
+        $$$u       u$u       u$$$
+        $$$u      u$$$u      u$$$
+         "$$$$uu$$$   $$$uu$$$$"
+          "$$$$$$$"   "$$$$$$$"
+            u$$$$$$$u$$$$$$$u
+             u$"$"$"$"$"$"$u
+  uuu        $$u$ $ $ $ $u$$       uuu
+ u$$$$        $$$$$u$u$u$$$       u$$$$
+  $$$$$uu      "$$$$$$$$$"     uu$$$$$$
+u$$$$$$$$$$$uu    """""    uuuu$$$$$$$$$$
+$$$$"""$$$$$$$$$$uuu   uu$$$$$$$$$"""$$$"
+ """      ""$$$$$$$$$$$uu ""$"""
+           uuuu ""$$$$$$$$$$uuu
+  u$$$uuu$$$$$$$$$uu ""$$$$$$$$$$$uuu$$$
+  $$$$$$$$$$""""           ""$$$$$$$$$$$"
+   "$$$$$"                      ""$$$$""
+     $$$"                         $$$$"
+)";
+
+    std::cout << "\033[31m" << skull << "\033[0m\n";
+
+    std::cout << "\033[1;31mX" << std::flush;
+    Sleep(30);
+
+    while (true) {
+        std::cout << "D" << std::flush;
+        Sleep(20);
+    }
+
+    return 0;
+}
